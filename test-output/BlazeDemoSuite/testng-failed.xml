@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [BlazeDemoSuite]">
+  <test thread-count="5" name="FlightBooking(failed)">
+    <classes>
+      <class name="tests.ReserveBooking">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="reserveBookingTest"/>
+        </methods>
+      </class> <!-- tests.ReserveBooking -->
+      <class name="tests.PurchasePageTests">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="purchasePageTest"/>
+        </methods>
+      </class> <!-- tests.PurchasePageTests -->
+      <class name="tests.FlightBookingTests">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="bookFlightTest"/>
+        </methods>
+      </class> <!-- tests.FlightBookingTests -->
+      <class name="tests.ConfirmationPageTests">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="confirmationPageTests"/>
+        </methods>
+      </class> <!-- tests.ConfirmationPageTests -->
+    </classes>
+  </test> <!-- FlightBooking(failed) -->
+</suite> <!-- Failed suite [BlazeDemoSuite] -->

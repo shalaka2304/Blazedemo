@@ -1,0 +1,6 @@
+base\BaseTest.class
+pages\PurchasePage.class
+tests\FlightBookingTests.class
+pages\ConfirmationPage.class
+pages\ReservePage.class
+pages\HomePage.class
